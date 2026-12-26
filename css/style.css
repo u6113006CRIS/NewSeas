@@ -180,23 +180,24 @@ body {
 }
 
 .volunteer-section {
-    width: 100vw;
+    width: 100%;
     max-width: none;
     box-sizing: border-box;
 
-    position: relative;
-    left: auto;
-    margin-left: calc(50% - 50vw);
-    margin-right: 0;
+    position: static;
+    margin: 0;
+    min-height: 100vh;
+    padding: 80px 5%;
 
-    min-height: 600px;
-    padding: 80px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
 
     background-color: #071c91;
     text-align: center;
     color: white;
 }
-
 .volunteer-section h2 {
     font-size: 22px;
     margin-bottom: 15px;
