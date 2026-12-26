@@ -37,10 +37,12 @@ body {
     font-size: 18px;
     font-weight: bold;
     white-space: nowrap;
+    transition: color 0.3s ease, transform 0.3s ease;
 }
 
 .navbar a:hover {
     color: #0033a0;
+    transform: translateY(-3px);
 }
 
 .logo img {
