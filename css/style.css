@@ -185,8 +185,9 @@ body {
     box-sizing: border-box;
 
     position: relative;
-    left: 50%;
-    margin-left: -50vw;
+    left: auto;
+    margin-left: calc(50% - 50vw);
+    margin-right: 0;
 
     min-height: 600px;
     padding: 80px 20px;
