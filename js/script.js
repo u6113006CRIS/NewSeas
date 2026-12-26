@@ -57,5 +57,38 @@ document.addEventListener("DOMContentLoaded", function () {
             signupDialog.close();
         });
     }
+    // ANIMATED ACHIEVEMENT COUNTERS
+    const counters = document.querySelectorAll(".counter");
 
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+                const counter = entry.target;
+                const target = Number(counter.dataset.target);
+                const duration = 1500;
+                const startTime = performance.now();
+
+                function updateCounter(currentTime) {
+                    const progress = Math.min(
+                        (currentTime - startTime) / duration, 1
+                    );
+
+                    counter.textContent = Math.floor(progress * target);
+
+                    if (progress < 1) {
+                        requestAnimationFrame(updateCounter);
+                    } else {
+                        counter.textContent = target;
+                    }
+                }
+
+                requestAnimationFrame(updateCounter);
+                observer.unobserve(counter);
+            }
+        });
+    }, { threshold: 0.5 });
+
+    counters.forEach((counter) => {
+        observer.observe(counter);
+    });
 });
