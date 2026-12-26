@@ -673,12 +673,13 @@ footer {
 /* VOLUNTEER REVIEWS */
 /* VOLUNTEER REVIEWS */
 .reviews {
+    width: 100%;
+    box-sizing: border-box;
     padding: 60px 0;
     text-align: center;
     background-color: #dcecf5;
     overflow: hidden;
 }
-
 .reviews h2 {
     color: #10258f;
     font-size: 28px;
