@@ -142,7 +142,7 @@ body {
     margin-bottom: 25px;
 }
 
-.stat span {
+.stat .white-line {
     display: block;
     width: 130px;
     height: 3px;
