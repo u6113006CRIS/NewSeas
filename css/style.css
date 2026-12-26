@@ -577,11 +577,22 @@ footer {
         font-size: 15px;
     }
 
-    .volunteer-section {
-        min-height: 500px;
-        padding: 50px 15px;
-    }
+  .volunteer-section {
+    width: 100%;
+    max-width: none;
+    box-sizing: border-box;
 
+    min-height: 600px;
+
+    margin: 40px 0;
+
+    padding: 80px 20px;
+
+    background-color: #071c91;
+
+    text-align: center;
+    color: white;
+}
     .volunteer-section h2 {
         font-size: 18px;
     }
