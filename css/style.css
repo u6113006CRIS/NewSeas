@@ -940,7 +940,14 @@ footer {
     padding: 0 !important;
     vertical-align: baseline;
 }
-
+.volunteer-section .opportunities,
+.volunteer-section .benefits {
+    width: 100vw;
+    max-width: 100vw;
+    margin-left: calc(50% - 50vw);
+    margin-right: calc(50% - 50vw);
+    box-sizing: border-box;
+}
 
 
 
